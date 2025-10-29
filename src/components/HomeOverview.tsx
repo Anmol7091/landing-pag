@@ -39,11 +39,11 @@ interface Industry {
   isHighlighted: boolean;
 }
 
-interface TabContent {
-  title: string;
-  description: string;
-  features: string[];
-}
+// interface TabContent {
+//   title: string;
+//   description: string;
+//   features: string[];
+// }
 
 const HomeOverview: React.FC = () => {
   const [activeTab, setActiveTab] = useState<string>("online-presence");
@@ -138,78 +138,78 @@ const HomeOverview: React.FC = () => {
   }, [currentIndex]);
 
   // ✅ Function to get content based on active tab
-  const getTabContent = (tabId: string): TabContent => {
-    switch (tabId) {
-      case "online-presence":
-        return {
-          title: "Your business headquarters on the web",
-          description:
-            "Complete profile with products, services, team, certifications, and portfolio. SEO-optimized so customers find you on Google. Updates reflect everywhere instantly — no website maintenance costs.",
-          features: [
-            "✓ Replace traditional website",
-            "✓ Mobile-optimized for WhatsApp sharing",
-            "✓ Embed in email signatures, invoices, social bios",
-          ],
-        };
-      case "customer-acquisition":
-        return {
-          title: "Attract and convert prospects",
-          description:
-            "Advanced lead generation tools and customer acquisition strategies to grow your business.",
-          features: [
-            "✓ Lead capture forms",
-            "✓ Automated follow-ups",
-            "✓ Conversion tracking",
-          ],
-        };
-      case "operations":
-        return {
-          title: "Streamline your operations",
-          description:
-            "Manage your business operations efficiently with our comprehensive tools.",
-          features: [
-            "✓ Order management",
-            "✓ Inventory tracking",
-            "✓ Process automation",
-          ],
-        };
-      case "growth-expansion":
-        return {
-          title: "Scale your business",
-          description:
-            "Tools and insights to help you expand and grow your business reach.",
-          features: [
-            "✓ Market analysis",
-            "✓ Growth strategies",
-            "✓ Performance metrics",
-          ],
-        };
-      case "analytics":
-        return {
-          title: "Data-driven insights",
-          description:
-            "Comprehensive analytics to understand your business performance.",
-          features: [
-            "✓ Real-time reporting",
-            "✓ Customer insights",
-            "✓ ROI tracking",
-          ],
-        };
-      default:
-        return {
-          title: "Your business headquarters on the web",
-          description:
-            "Complete profile with products, services, team, certifications, and portfolio.",
-          features: [
-            "✓ Professional presence",
-            "✓ Easy management",
-            "✓ Growth tools",
-          ],
-        };
-    }
-  };
+  // const getTabContent = (tabId: string): TabContent => {
+  //   switch (tabId) {
+  //     case "online-presence":
+  //       return {
+  //         title: "Your business headquarters on the web",
+  //         description:
+  //           "Complete profile with products, services, team, certifications, and portfolio. SEO-optimized so customers find you on Google. Updates reflect everywhere instantly — no website maintenance costs.",
+  //         features: [
+  //           "✓ Replace traditional website",
+  //           "✓ Mobile-optimized for WhatsApp sharing",
+  //           "✓ Embed in email signatures, invoices, social bios",
+  //         ],
+  //       };
+  //     case "customer-acquisition":
+  //       return {
+  //         title: "Attract and convert prospects",
+  //         description:
+  //           "Advanced lead generation tools and customer acquisition strategies to grow your business.",
+  //         features: [
+  //           "✓ Lead capture forms",
+  //           "✓ Automated follow-ups",
+  //           "✓ Conversion tracking",
+  //         ],
+  //       };
+  //     case "operations":
+  //       return {
+  //         title: "Streamline your operations",
+  //         description:
+  //           "Manage your business operations efficiently with our comprehensive tools.",
+  //         features: [
+  //           "✓ Order management",
+  //           "✓ Inventory tracking",
+  //           "✓ Process automation",
+  //         ],
+  //       };
+  //     case "growth-expansion":
+  //       return {
+  //         title: "Scale your business",
+  //         description:
+  //           "Tools and insights to help you expand and grow your business reach.",
+  //         features: [
+  //           "✓ Market analysis",
+  //           "✓ Growth strategies",
+  //           "✓ Performance metrics",
+  //         ],
+  //       };
+  //     case "analytics":
+  //       return {
+  //         title: "Data-driven insights",
+  //         description:
+  //           "Comprehensive analytics to understand your business performance.",
+  //         features: [
+  //           "✓ Real-time reporting",
+  //           "✓ Customer insights",
+  //           "✓ ROI tracking",
+  //         ],
+  //       };
+  //     default:
+  //       return {
+  //         title: "Your business headquarters on the web",
+  //         description:
+  //           "Complete profile with products, services, team, certifications, and portfolio.",
+  //         features: [
+  //           "✓ Professional presence",
+  //           "✓ Easy management",
+  //           "✓ Growth tools",
+  //         ],
+  //       };
+  //   }
+  // };
 
-  const currentContent = getTabContent(activeTab);
+  // const currentContent = getTabContent(activeTab);
 
   return (
     <div className="min-h-screen bg-gray-50">
